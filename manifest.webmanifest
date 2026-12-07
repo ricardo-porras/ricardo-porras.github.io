@@ -1,6 +1,6 @@
 {
   "name": "Comando Central",
-  "short_name": "Comando",
+  "short_name": "RP Panel",
   "description": "Panel de control de la campaña de Ricardo Porras.",
   "lang": "es-CO",
   "start_url": "./",
